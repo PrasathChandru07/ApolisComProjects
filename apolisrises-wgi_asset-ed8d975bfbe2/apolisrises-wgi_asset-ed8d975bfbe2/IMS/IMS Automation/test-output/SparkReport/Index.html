@@ -1,0 +1,1226 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Extent</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa bdd-report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Automation Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Sep 1, 2022 05:13:27 PM</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">@reg</a><a class="dropdown-item" href="#">@login</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Login</p>
+            <p class="text-sm">
+              <span>5:13:27 PM</span> / <span>00:00:28:239</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Login</h5>
+<span class='badge badge-success'>09.01.2022 5:13:27 PM</span>
+<span class='badge badge-danger'>09.01.2022 5:13:56 PM</span>
+<span class='badge badge-default'>00:00:28:239</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="2"><span class="badge log pass-bg mr-2">Pass</span>Successful Login With Valid Credentials</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_launch_the_browser()">
+                <span>Given User launchs the browser</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.login()">
+                <span>When User login to the application</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">IMS</p>
+            <p class="text-sm">
+              <span>5:13:56 PM</span> / <span>00:11:20:632</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">IMS</h5>
+<span class='badge badge-success'>09.01.2022 5:13:56 PM</span>
+<span class='badge badge-danger'>09.01.2022 5:25:16 PM</span>
+<span class='badge badge-default'>00:11:20:632</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="6"><span class="badge log pass-bg mr-2">Pass</span>Category page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDef.navigate_to_ims_category_page()">
+                <span>Given Navigate to IMS Category page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_add_button()">
+                <span>When User click on add button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.category_added_successfully_message_displayed()">
+                <span>Then Category added successfully message displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_search_the_add_category()">
+                <span>Then User Search the add category</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_edit_option()">
+                <span>And User click on edit option</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_edit_the_fields()">
+                <span>And User edit the fields</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_submit_button()">
+                <span>And User click on submit button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.category_updated_successfully_message_displayed()">
+                <span>Then Category updated successfully message displayed</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="15"><span class="badge log pass-bg mr-2">Pass</span>Sub Category Page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_navigate_to_subcategory_page()">
+                <span>Given User navigate to Subcategory page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_add_button_in_sub_category()">
+                <span>When User click on add button in Sub category</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_give_the_mandatory_fields_in_sub_category()">
+                <span>And User give the mandatory fields in Sub category</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.click_on_submit_button_in_sub_category()">
+                <span>And Click on submit button in Sub category</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.sub_category_added_successfully_message_is_displayed()">
+                <span>Then Sub category added successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_search_the_sub_category()">
+                <span>Then User Search the Sub category</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_edit_option_in_sub_category()">
+                <span>And User click on edit option in Sub category</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_edit_the_fields_in_sub_category()">
+                <span>And User edit the fields in Sub category</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_submit_button_in_sub_category_page()">
+                <span>And User click on submit button in Sub category page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.sub_category_updated_successfully_message_is_displayed()">
+                <span>Then Sub category updated successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_filter_button_in_sub_category()">
+                <span>Then User click on Filter button in Sub category</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_give_the_required_details_in_sub_category()">
+                <span>And User give the required details in Sub category</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_clear_filter_in_sub_category()">
+                <span>Then User click on Clear filter in Sub category</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="29"><span class="badge log pass-bg mr-2">Pass</span>Department Page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_is_click_on_department_page()">
+                <span>Given User is click on Department page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_enters_to_department_page_click_on_add_button()">
+                <span>When User enters to Department page click on add button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_give_the_mandatory_fields()">
+                <span>And User give the mandatory fields</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.click_on_submit_button()">
+                <span>And Click on submit button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.department_added_successfully_message_is_displayed()">
+                <span>Then Department added successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_search_the_department()">
+                <span>Then User Search the Department</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.department_updated_successfully_message_is_displayed()">
+                <span>Then Department updated successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="37"><span class="badge log pass-bg mr-2">Pass</span>Storetype Page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_is_click_on_storetype_page()">
+                <span>Given User is click on Storetype page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_add_button()">
+                <span>When User click add button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_give_the_all_the_details()">
+                <span>And User give the all the details</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.click_on_the_submit_button()">
+                <span>And Click on the submit button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.storetype_added_successfully_msg_is_displayed()">
+                <span>Then Storetype added successfully msg is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_search_the_added_storetype()">
+                <span>Then User Search the added Storetype</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_edit_options()">
+                <span>And User click on edit options</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_edit_the_details()">
+                <span>And User edit the details</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.storetype_updated_successfully_message_is_displayed()">
+                <span>Then Storetype updated successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="47"><span class="badge log pass-bg mr-2">Pass</span>GLCode Page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_navigate_to_gl_code_page()">
+                <span>Given User navigate to GLCode page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_add_btn()">
+                <span>When User click add btn</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_give_mandatory_fields()">
+                <span>And User give mandatory fields</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.click_submit_button()">
+                <span>And Click submit button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.gl_code_added_successfully_message_is_displayed()">
+                <span>Then GLCode added successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_search_the_gl_code()">
+                <span>Then User Search the GLCode</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_edit_option()">
+                <span>And User click edit option</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_edit_all_the_fields()">
+                <span>And User edit all the fields</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_submit_btn()">
+                <span>And User click submit btn</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.gl_code_updated_successfully_message_is_displayed()">
+                <span>Then GLCode updated successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="58"><span class="badge log pass-bg mr-2">Pass</span>Casepack Page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_navigate_to_casepack_page()">
+                <span>Given User navigate to Casepack page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_add_button_in_casepack_page()">
+                <span>When User click on add button in Casepack Page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_give_the_mandatory_fields_in_casepack_page()">
+                <span>And User give the mandatory fields in Casepack Page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.click_on_submit_button_in_casepack_page()">
+                <span>And Click on submit button in Casepack Page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.casepack_added_successfully_message_is_displayed()">
+                <span>Then Casepack added successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_search_the_casepack()">
+                <span>Then User Search the Casepack</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_edit_option_in_casepack_page()">
+                <span>And User click on edit option in Casepack Page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_edit_the_fields_in_casepack_page()">
+                <span>And User edit the fields in Casepack Page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_submit_button_in_casepack_page()">
+                <span>And User click submit button in Casepack Page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.casepack_updated_successfully_message_is_displayed()">
+                <span>Then Casepack updated successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="69"><span class="badge log pass-bg mr-2">Pass</span>Vendor Page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_navigate_to_vendor_page()">
+                <span>Given User navigate to Vendor page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_add_button_vendor_page()">
+                <span>When User click on add button Vendor page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_enter_the_mandatory_fields_vendor_page()">
+                <span>And User enter the mandatory fields Vendor page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.click_on_submit_button_vendor_page()">
+                <span>And Click on submit button Vendor page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.vendor_added_successfully_message_is_displayed()">
+                <span>Then Vendor added successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_search_the_vendor()">
+                <span>Then User Search the Vendor</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_edit_option_vendor_page()">
+                <span>And User click on edit option Vendor page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_edit_the_fields_vendor_page()">
+                <span>And User edit the fields Vendor page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_submit_button_vendor_page()">
+                <span>And User click on submit button Vendor page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.vendor_updated_successfully_message_is_displayed()">
+                <span>Then Vendor updated successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="80"><span class="badge log pass-bg mr-2">Pass</span>Manufacturer Page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_navigate_to_manufacturer_page()">
+                <span>Given User navigate to Manufacturer page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_add_button_manufacturer_page()">
+                <span>When User click on add button Manufacturer page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_enter_the_mandatory_fields_manufacturer_page()">
+                <span>And User enter the mandatory fields Manufacturer page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.click_on_submit_button_manufacturer_page()">
+                <span>And Click on submit button Manufacturer page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.manufacturer_added_successfully_message_is_displayed()">
+                <span>Then Manufacturer added successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_search_the_manufacturer()">
+                <span>Then User Search the Manufacturer</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_edit_option_manufacturer_page()">
+                <span>And User click on edit option Manufacturer page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_edit_the_fields_manufacturer_page()">
+                <span>And User edit the fields Manufacturer page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_submit_button_manufacturer_page()">
+                <span>And User click on submit button Manufacturer page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.manufacturer_updated_successfully_message_is_displayed()">
+                <span>Then Manufacturer updated successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="91"><span class="badge log pass-bg mr-2">Pass</span>Productitem Page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_navigate_to_productitem_page()">
+                <span>Given User navigate to Productitem page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_add_button_productitem_page()">
+                <span>When User click on add button Productitem page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_enter_the_mandatory_fields_productitem_page()">
+                <span>And User enter the mandatory fields Productitem page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.click_on_submit_button_productitem_page()">
+                <span>And Click on submit button Productitem page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.productitem_added_successfully_message_is_displayed()">
+                <span>Then Productitem added successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_search_the_productitem()">
+                <span>Then User Search the Productitem</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_edit_option_productitem()">
+                <span>And User click on edit option Productitem</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_edit_the_fields_productitem_page()">
+                <span>And User edit the fields Productitem page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_submit_button_productitem_page()">
+                <span>And User click on submit button Productitem page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.productitem_updated_successfully_message_is_displayed()">
+                <span>Then Productitem updated successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_filter_button()">
+                <span>Then User click on Filter button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_give_the_required_details()">
+                <span>And User give the required details</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_clear_filter()">
+                <span>Then User click on Clear filter</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_import()">
+                <span>And User click on Import</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_give_the_upload_file()">
+                <span>And User give the upload file</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.product_item_added_success_message_is_displayed()">
+                <span>And Product Item imported success message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_export()">
+                <span>Then User click on export</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="109"><span class="badge log pass-bg mr-2">Pass</span>Purchasedetails Page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_navigate_to_purchasedetails_page()">
+                <span>Given User navigate to Purchasedetails page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_add_button_purchasedetails_page()">
+                <span>When User click on add button Purchasedetails page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_enter_the_mandatory_fields_purchasedetails_page()">
+                <span>And User enter the mandatory fields Purchasedetails page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.click_on_submit_button_purchasedetails_page()">
+                <span>And Click on submit button Purchasedetails page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.purchasedetails_added_successfully_message_is_displayed()">
+                <span>Then Purchasedetails added successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_search_the_purchasedetails()">
+                <span>Then User Search the Purchasedetails</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_edit_option_purchasedetails()">
+                <span>And User click on edit option Purchasedetails</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_edit_the_fields_purchasedetails_page()">
+                <span>And User edit the fields Purchasedetails page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_submit_button_purchasedetails_page()">
+                <span>And User click on submit button Purchasedetails page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.purchasedetails_updated_successfully_message_is_displayed()">
+                <span>Then Purchasedetails updated successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_filter_button_in_purchasedetails_page()">
+                <span>Then User click on Filter button in Purchasedetails page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_give_the_required_details_in_purchadedetails_page()">
+                <span>And User give the required details in purchadedetails page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_clear_filter_in_purchasedetails_page()">
+                <span>Then User click on Clear filter in purchasedetails page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_import_in_purchasedetails_page()">
+                <span>And User click on Import in purchasedetails page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_give_the_upload_file_in_purchasedetails_page()">
+                <span>And User give the upload file in purchasedetails page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.purchase_details_imported_success_message_is_displayed()">
+                <span>And Purchase details imported success message is displayed</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_export_in_purchasedetails_page()">
+                <span>Then User click on export in purchasedetails page</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="127"><span class="badge log pass-bg mr-2">Pass</span>Stockupdate Page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_navigate_to_stockupdate_page()">
+                <span>Given User navigate to Stockupdate page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_property()">
+                <span>And User click on property</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_give_the_details()">
+                <span>And User give the details</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.user_click_on_update()">
+                <span>Then User click on update</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDef.stock_updated_successfully_message_is_displayed()">
+                <span>Then Stock Updated successfully message is displayed</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">2</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>11</span>
+</span>
+<p class="name">@reg</p>
+<p class="duration text-sm">11 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@reg</h4>
+<span status="pass" class='badge log pass-bg'>11 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>17:13:56 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='6'>Category page</a>
+<div class="">
+<span class="badge badge-default">IMS.Category page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>17:14:41 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='15'>Sub Category Page</a>
+<div class="">
+<span class="badge badge-default">IMS.Sub Category Page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>17:15:58 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='29'>Department Page</a>
+<div class="">
+<span class="badge badge-default">IMS.Department Page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>17:16:54 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='37'>Storetype Page</a>
+<div class="">
+<span class="badge badge-default">IMS.Storetype Page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>17:17:40 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='47'>GLCode Page</a>
+<div class="">
+<span class="badge badge-default">IMS.GLCode Page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>17:18:39 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='58'>Casepack Page</a>
+<div class="">
+<span class="badge badge-default">IMS.Casepack Page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>17:19:32 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='69'>Vendor Page</a>
+<div class="">
+<span class="badge badge-default">IMS.Vendor Page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>17:20:28 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='80'>Manufacturer Page</a>
+<div class="">
+<span class="badge badge-default">IMS.Manufacturer Page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>17:21:29 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='91'>Productitem Page</a>
+<div class="">
+<span class="badge badge-default">IMS.Productitem Page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>17:23:06 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='109'>Purchasedetails Page</a>
+<div class="">
+<span class="badge badge-default">IMS.Purchasedetails Page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>17:24:59 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='127'>Stockupdate Page</a>
+<div class="">
+<span class="badge badge-default">IMS.Stockupdate Page</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@login</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@login</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>17:13:27 PM</td>
+<td>
+<a href="#" class="linked" test-id='1' id='2'>Successful Login With Valid Credentials</a>
+<div class="">
+<span class="badge badge-default">Login.Successful Login With Valid Credentials</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Sep 1, 2022 05:13:27 PM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Sep 1, 2022 05:25:16 PM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Features Passed</p>
+<h3>2</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Features Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Features</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'>
+<b>2</b> features passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> features failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Scenarios</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='child-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'><b>12</b> scenarios passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> scenarios failed,
+<b>0</b> skipped, <b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Steps</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='grandchild-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'><b>118</b> steps passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> steps failed,
+<b>0</b> skipped, <b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"Login":28.239,"IMS":680.632
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>@reg</td>
+<td>11</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@login</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 2,
+failParent: 0,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 12,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 118,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

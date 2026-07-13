@@ -1,0 +1,1670 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Extent</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa bdd-report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Automation Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Jun 3, 2022 11:06:29 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">@Surgical</a><a class="dropdown-item" href="#">@Medical</a><a class="dropdown-item" href="#">@staticPage</a><a class="dropdown-item" href="#">@blog</a><a class="dropdown-item" href="#">@Cosmetic</a><a class="dropdown-item" href="#">@Appointment</a><a class="dropdown-item" href="#">@VeinClinic</a><a class="dropdown-item" href="#">@Resource</a><a class="dropdown-item" href="#">@SPA</a><a class="dropdown-item" href="#">@homepage</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Ocean skin and vein Blog module</p>
+            <p class="text-sm">
+              <span>11:06:30 pm</span> / <span>00:01:24:690</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Ocean skin and vein Blog module</h5>
+<span class='badge badge-success'>06.03.2022 11:06:30 pm</span>
+<span class='badge badge-danger'>06.03.2022 11:07:54 pm</span>
+<span class='badge badge-default'>00:01:24:690</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="2"><span class="badge log pass-bg mr-2">Pass</span>Verify blog page of ocean skin and vein</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_blog_page()">
+                <span>Given User enter blog page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_explore_a_non_surgical_option_post()">
+                <span>And User click Explore a Non-Surgical Option post</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_like_the_explore_a_non_surgical_option_post()">
+                <span>When User like the Explore a Non-Surgical Option post</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_should_enter_name()">
+                <span>And User should enter name</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_should_enter_email_id()">
+                <span>And User should enter email id</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_should_enter_a_comment()">
+                <span>Then User should enter a comment</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_post_a_comment_in_explore_a_non_surgical_option()">
+                <span>And User post a comment in Explore a Non-Surgical Option</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_get_your_comment_has_been_sent_successfully_message()">
+                <span>Then User get Your comment has been sent successfully message</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="19"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Booking for a doctor appointment in Ocean skin and vein</p>
+            <p class="text-sm">
+              <span>11:07:54 pm</span> / <span>00:01:49:599</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Booking for a doctor appointment in Ocean skin and vein</h5>
+<span class='badge badge-success'>06.03.2022 11:07:54 pm</span>
+<span class='badge badge-danger'>06.03.2022 11:09:44 pm</span>
+<span class='badge badge-default'>00:01:49:599</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="20"><span class="badge log pass-bg mr-2">Pass</span>Verify request an appointment</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_request_an_appointment()">
+                <span>Given User click request an appointment</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_details_for_an_appointment()">
+                <span>Then User enter details for an appointment</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_submit_button()">
+                <span>Then User click submit button</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="27"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Automation Script for Ocean Skin and Vein</p>
+            <p class="text-sm">
+              <span>11:09:44 pm</span> / <span>00:15:10:807</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Automation Script for Ocean Skin and Vein</h5>
+<span class='badge badge-success'>06.03.2022 11:09:44 pm</span>
+<span class='badge badge-danger'>06.03.2022 11:24:55 pm</span>
+<span class='badge badge-default'>00:15:10:807</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=27</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="28"><span class="badge log pass-bg mr-2">Pass</span>Verify ocean skin and vein meet our team module</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_launch_the_browser()">
+                <span>Given User launch the browser</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_meet_our_team_button()">
+                <span>When User click on meet our team button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_meet_our_team_paragraph()">
+                <span>And User read meet our team paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_divya_shokeen_read_more_button()">
+                <span>And User click on DIVYA SHOKEEN read more button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_divya_shokeen_paragraph()">
+                <span>Then User read DIVYA SHOKEEN paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_again_meet_our_team1()">
+                <span>And User come back again meet our team1</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_raj_khalsa_read_more_button()">
+                <span>And User click RAJ KHALSA read more button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_raj_khalsa_paragraph()">
+                <span>Then User read RAJ KHALSA paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_again_meet_our_team2()">
+                <span>Then User come back again meet our team2</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_nikki_tang_md_read_more_button()">
+                <span>Then User click NIKKI TANG MD read more button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_nikki_tang_md_paragraph()">
+                <span>And User read NIKKI TANG MD paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_meet_our_team3()">
+                <span>Then User come back meet our team3</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_anh_dao_le_read_more_button()">
+                <span>And User click ANH-DAO LE read more button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_anh_dao_le_paragraph()">
+                <span>Then User read ANH-DAO LE paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_meet_our_team4()">
+                <span>Then User come back meet our team4</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_rita_balyan_read_more_button()">
+                <span>And User click RITA BALYAN read more button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_rita_balyan_paragraph()">
+                <span>Then User read RITA BALYAN paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_meet_out_team5()">
+                <span>Then User come back meet out team5</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_melissa_maurer_read_more_button()">
+                <span>And User click MELISSA MAURER read more button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_melissa_maurer_paragraph()">
+                <span>Then User read MELISSA MAURER paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_meet_out_team6()">
+                <span>Then User come back meet out team6</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_isabel_nguyen_read_more_button()">
+                <span>And User click ISABEL NGUYEN read more button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_isabel_nguyen_paragraph()">
+                <span>Then User read ISABEL NGUYEN paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_meet_out_team7()">
+                <span>Then User come back meet out team7</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_stefani_cortright_read_more_button()">
+                <span>And User click STEFANI CORTRIGHT read more button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_stefani_cortright_paragraph()">
+                <span>Then User read STEFANI CORTRIGHT paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_meet_out_team8()">
+                <span>Then User come back meet out team8</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="83"><span class="badge log pass-bg mr-2">Pass</span>Verify Ocean skin and vein Medical module</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_medical_button()">
+                <span>Given User click Medical button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_medical_paragraph()">
+                <span>When User read medical paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_acne_button()">
+                <span>Then User click ACNE button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_acne_paragraph()">
+                <span>Then User read ACNE paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_medical_page()">
+                <span>Then User come back medical page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_allergies_button()">
+                <span>Then User click ALLERGIES button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_allergies_paragraph()">
+                <span>Then User read ALLERGIES paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_medical_page1()">
+                <span>Then User come back medical page1</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_eczema_button()">
+                <span>Then User click ECZEMA button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_eczema_paragraph()">
+                <span>Then User read ECZEMA paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_medical_page2()">
+                <span>Then User come back medical page2</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_melasma_button()">
+                <span>Then User click MELASMA button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_melasma_paragraph()">
+                <span>Then User read MELASMA paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_medical_page3()">
+                <span>Then User come back medical page3</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_rashes_button()">
+                <span>Then User click RASHES button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_rashes_paragraph()">
+                <span>Then User read RASHES paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_medical_page4()">
+                <span>Then User come back medical page4</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_rhinophyma_button()">
+                <span>Then User click RHINOPHYMA button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_rhinophyma_paragraph()">
+                <span>Then User read RHINOPHYMA paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_medical_page5()">
+                <span>Then User come back medical page5</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_rosacea_button()">
+                <span>Then User click ROSACEA button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_rosacea_paragraph()">
+                <span>Then User read ROSACEA paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_medical_page6()">
+                <span>Then User come back medical page6</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_skin_cancer_button()">
+                <span>Then User click SKIN CANCER button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_skin_cancer_paragraph()">
+                <span>Then User read SKIN CANCER paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_medical_page7()">
+                <span>Then User come back medical page7</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_skin_growth_button()">
+                <span>Then User click SKIN GROWTH button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_skin_growth_paragraph()">
+                <span>Then User read SKIN GROWTH paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_skin_tags_button()">
+                <span>Then User click Skin Tags button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_skin_tags_paragraph()">
+                <span>Then User read Skin Tags paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_skin_growth_page()">
+                <span>Then User come back skin growth page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_angiomas_button()">
+                <span>Then User click ANGIOMAS button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_angiomas_paragraph_and_back_to_skin_growth_page()">
+                <span>Then User read ANGIOMAS paragraph and back to skin growth page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_cysts_button()">
+                <span>Then User click CYSTS button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_cysts_paragraph_and_back_to_skin_growth_page()">
+                <span>Then User read CYSTS paragraph and back to skin growth page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_fatty_tumors_lipomas_button()">
+                <span>Then User click Fatty Tumors / Lipomas button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_fatty_tumors_lipomas_paragraph_and_back_to_skin_growth_page()">
+                <span>Then User read Fatty Tumors / Lipomas paragraph and back to skin growth page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_moles_button()">
+                <span>Then User click Moles button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_moles_paragraph_and_come_back_to_skin_growth_page()">
+                <span>Then User read Moles paragraph and come back to skin growth page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_keloids_button()">
+                <span>Then User click Keloids button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_keloids_paragraph_and_come_back_to_skin_growth_page()">
+                <span>Then User read Keloids paragraph and come back to skin growth page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_seborrheic_keratosis_button()">
+                <span>Then User click Seborrheic Keratosis button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_seborrheic_keratosis_paragraph_and_come_back_to_skin_growth_page()">
+                <span>Then User read Seborrheic Keratosis paragraph and come back to skin growth page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_come_back_medical_page()">
+                <span>Then User come back medical page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_skin_infections_button()">
+                <span>Then User click SKIN INFECTIONS button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_skin_infections_paragraph_and_come_back_medical_page()">
+                <span>Then User read SKIN INFECTIONS paragraph and come back medical page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_psoriasis_button()">
+                <span>Then User click PSORIASIS button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_psoriasis_paragraph_and_come_back_medical_page()">
+                <span>Then User read PSORIASIS paragraph and come back medical page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pediatric_dermatology_button()">
+                <span>Then User click PEDIATRIC DERMATOLOGY button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_pediatric_dermatology_paragraph_and_come_back_medical_page()">
+                <span>Then User read PEDIATRIC DERMATOLOGY paragraph and come back medical page</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="184"><span class="badge log pass-bg mr-2">Pass</span>Verify Ocean skin and vein surgical module</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_surgical_page()">
+                <span>Given User click surgical page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_surgical_paragraph_and_come_back_to_surgical_page()">
+                <span>When User read surgical paragraph and come back to surgical page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_types_of_skin_cancer_button()">
+                <span>Then User click TYPES OF SKIN CANCER button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_skin_cancer_paragraph_and_come_back_to_surgical_page()">
+                <span>Then User read skin cancer paragraph and come back to surgical page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_excisions_button()">
+                <span>Then User click EXCISIONS button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_excisions_paragraph_and_come_back_to_surgical_page()">
+                <span>Then User read EXCISIONS paragraph and come back to surgical page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_mohs_surgery_button()">
+                <span>Then User click MOHS SURGERY button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_mohs_surgery_paragraph_and_come_back_to_surgical_page()">
+                <span>Then User read MOHS SURGERY paragraph and come back to surgical page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_superficial_radiation_surgery_button()">
+                <span>Then User click SUPERFICIAL RADIATION SURGERY button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_superficial_radiation_surgery_paragraph()">
+                <span>Then User read SUPERFICIAL RADIATION SURGERY paragraph</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="205"><span class="badge log pass-bg mr-2">Pass</span>Verify Vein Clinic module of Ocean skin and vein</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_vein_clinic_button()">
+                <span>Given User click Vein Clinic button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_about_vein_clinic_and_read_treatments_details()">
+                <span>Then User read about Vein Clinic and read treatments details</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="210"><span class="badge log pass-bg mr-2">Pass</span>Verify Ocean skin and vein Cosmetic module</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_cosmetic_button()">
+                <span>Given User click Cosmetic button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_acne_cosmetic_button()">
+                <span>When User click ACNE COSMETIC button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_acne_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read ACNE paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_acne_scars_button()">
+                <span>Then User click ACNE SCARS button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_acne_scars_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read ACNE SCARS paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_aging_hands_button()">
+                <span>Then User click AGING HANDS button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_aging_hands_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read AGING HANDS paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_cellulite_button()">
+                <span>Then User click CELLULITE button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_cellulite_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read CELLULITE paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_dark_circles_button()">
+                <span>Then User click DARK CIRCLES button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_dark_circles_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read DARK CIRCLES paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_hair_loss_button()">
+                <span>Then User click HAIR LOSS button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_hair_loss_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read HAIR LOSS paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_lips_button()">
+                <span>Then User click LIPS button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_lips_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read LIPS paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_neck_sculpt_button()">
+                <span>Then User click NECK SCULPT button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_neck_sculpt_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read NECK SCULPT paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pore_size_button()">
+                <span>Then User click PORE SIZE button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_pore_size_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read PORE SIZE paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_skin_tags_in_cosmetic_button()">
+                <span>Then User click SKIN TAGS in cosmetic button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_skin_tags_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read SKIN TAGS paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_uneven_tone_button()">
+                <span>Then User click UNEVEN TONE button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_uneven_tone_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read UNEVEN TONE paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_volume_loss_button()">
+                <span>Then User click VOLUME LOSS button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_volume_loss_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read VOLUME LOSS paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_wrinkles_button()">
+                <span>Then User click WRINKLES button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_wrinkles_paragraph_and_come_back_to_cosmetic_page()">
+                <span>Then User read WRINKLES paragraph and come back to cosmetic page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_cosmetics_our_services_paragraph()">
+                <span>Then User read Cosmetics our services paragraph</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="267"><span class="badge log pass-bg mr-2">Pass</span>Verify Ocean skin and vein SPA module</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_spa_button()">
+                <span>Given User click SPA button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_spa_paragraph()">
+                <span>When User read spa paragraph</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_acne_spa_button()">
+                <span>Then User click ACNE spa button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_acne_content_and_back_to_spa_page()">
+                <span>Then User read acne content and back to spa page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_rejuvenating_anti_aging_button()">
+                <span>Then User click Rejuvenating / Anti-Aging button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_rejuvenating_anti_aging_content_and_back_to_spa_page()">
+                <span>Then User read Rejuvenating / Anti-Aging content and back to spa page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_rosacea_spa_button()">
+                <span>Then User click Rosacea spa button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_rosacea_content_and_back_to_spa_page()">
+                <span>Then User read Rosacea content and back to spa page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_classic_skincare_spa_button()">
+                <span>Then User click Classic Skincare spa button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_classic_skincare_content()">
+                <span>Then User read Classic Skincare content</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="288"><span class="badge log pass-bg mr-2">Pass</span>Verify Ocean skin and vein Resource module</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_resource_button()">
+                <span>Given User click Resource button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_read_all_content_in_resource_page()">
+                <span>When User read all content in resource page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pre_and_post_procedure_care_information_button()">
+                <span>Then User click Pre and Post Procedure Care Information button</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">10</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Surgical</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Surgical</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:20:17 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='184'>Verify Ocean skin and vein surgical module</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify Ocean skin and vein surgical module</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Medical</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Medical</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:13:24 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='83'>Verify Ocean skin and vein Medical module</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify Ocean skin and vein Medical module</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>9</span>
+</span>
+<p class="name">@staticPage</p>
+<p class="duration text-sm">9 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@staticPage</h4>
+<span status="pass" class='badge log pass-bg'>9 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:06:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='2'>Verify blog page of ocean skin and vein</a>
+<div class="">
+<span class="badge badge-default">Ocean skin and vein Blog module.Verify blog page of ocean skin and vein</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:07:54 pm</td>
+<td>
+<a href="#" class="linked" test-id='19' id='20'>Verify request an appointment</a>
+<div class="">
+<span class="badge badge-default">Booking for a doctor appointment in Ocean skin and vein.Verify request an appointment</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:09:44 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='28'>Verify ocean skin and vein meet our team module</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify ocean skin and vein meet our team module</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:13:24 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='83'>Verify Ocean skin and vein Medical module</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify Ocean skin and vein Medical module</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:20:17 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='184'>Verify Ocean skin and vein surgical module</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify Ocean skin and vein surgical module</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:21:36 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='205'>Verify Vein Clinic module of Ocean skin and vein</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify Vein Clinic module of Ocean skin and vein</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:22:05 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='210'>Verify Ocean skin and vein Cosmetic module</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify Ocean skin and vein Cosmetic module</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:23:50 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='267'>Verify Ocean skin and vein SPA module</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify Ocean skin and vein SPA module</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:24:43 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='288'>Verify Ocean skin and vein Resource module</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify Ocean skin and vein Resource module</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@blog</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@blog</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:06:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='2'>Verify blog page of ocean skin and vein</a>
+<div class="">
+<span class="badge badge-default">Ocean skin and vein Blog module.Verify blog page of ocean skin and vein</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Cosmetic</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Cosmetic</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:22:05 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='210'>Verify Ocean skin and vein Cosmetic module</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify Ocean skin and vein Cosmetic module</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Appointment</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Appointment</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:07:54 pm</td>
+<td>
+<a href="#" class="linked" test-id='19' id='20'>Verify request an appointment</a>
+<div class="">
+<span class="badge badge-default">Booking for a doctor appointment in Ocean skin and vein.Verify request an appointment</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@VeinClinic</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@VeinClinic</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:21:36 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='205'>Verify Vein Clinic module of Ocean skin and vein</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify Vein Clinic module of Ocean skin and vein</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Resource</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Resource</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:24:43 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='288'>Verify Ocean skin and vein Resource module</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify Ocean skin and vein Resource module</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@SPA</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@SPA</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:23:50 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='267'>Verify Ocean skin and vein SPA module</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify Ocean skin and vein SPA module</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@homepage</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@homepage</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>23:09:44 pm</td>
+<td>
+<a href="#" class="linked" test-id='27' id='28'>Verify ocean skin and vein meet our team module</a>
+<div class="">
+<span class="badge badge-default">Automation Script for Ocean Skin and Vein.Verify ocean skin and vein meet our team module</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Jun 3, 2022 11:06:29 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Jun 3, 2022 11:24:55 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Features Passed</p>
+<h3>3</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Features Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Features</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'>
+<b>3</b> features passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> features failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Scenarios</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='child-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'><b>9</b> scenarios passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> scenarios failed,
+<b>0</b> skipped, <b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Steps</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='grandchild-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'><b>141</b> steps passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> steps failed,
+<b>0</b> skipped, <b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"Ocean skin and vein Blog module":84.69,"Booking for a doctor appointment in Ocean skin and vein":109.599,"Automation Script for Ocean Skin and Vein":910.807
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>@Surgical</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Medical</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@staticPage</td>
+<td>9</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@blog</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Cosmetic</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Appointment</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@VeinClinic</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Resource</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@SPA</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@homepage</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 3,
+failParent: 0,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 9,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 141,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

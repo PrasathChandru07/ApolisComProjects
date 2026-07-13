@@ -1,0 +1,6 @@
+1. How does pricing work?
+Pricing in the ParkRoll marketplace is set by our parking partners. When you search for parking in parkroll.com, we’ll show you the prices based on your length of stay, location, the reservation dates, and times.
+2. What is a service fee?
+A service fee is added to each transaction on a per-reservation basis. The service fee helps us invest in new features and services and allows ParkRoll to cover the costs of operating our platform while providing industry-leading customer support, processing and fulfillment services, and ongoing operation and maintenance.
+3. What are the "additional fees" charged for airport parking?
+This amount covers fees charged by the facility operator for costs such as airport charges, facility fees, and additional operator expenses, as estimated by ParkRoll.
