@@ -1,0 +1,17 @@
+1. Can I delete and unsubscribe from my account?
+To deactivate your ParkRoll account, please reach out to us at support@parkroll.com
+2. Is your site secure?
+Yes! We have a secure checkout process. All our billing goes through Stripe and PayPal, a multi-million-dollar company that operates in 20 countries, and we don’t store full credit card information anywhere on our site. Feel free to visit https://stripe.com/and https://www.paypal.com/ for more information.
+3. When will my card be charged?
+Your card is charged when you press “pay now”, not when the reservation starts or ends.
+4. How long does a refund take?
+Depending on your bank or credit card company, a refund can take 5 to 7 business days to post on the account.
+5. How do I know if my payment went through?
+If your payment goes through, you’ll see a confirmation page with a Reservation ID number, your confirmation number for the reservation. You’ll also receive a confirmation via email and phone number containing your parking pass immediately. If you haven’t received a confirmation email and you don’t see any charges on your card, the payment has not gone through.
+6. Can I use Apple Pay/Android Pay?
+Yes! As long as you have Apple Pay or Android Pay set up on your phone and turned on, those purchase options will automatically show up on the checkout page.
+7. Can I sell my parking pass?
+Unfortunately, selling our parking passes through a third-party site is a violation of our terms and conditions. When our parking passes are sold through a third-party site, we no longer have the driver’s contact information, which can cause a lot of issues. You can always cancel your reservation before it begins if your plans change!PASS: How can I rent my Parking Space with ParkRoll?
+PASS: No refund will be done for unused spots
+PASS: What is the process involved in renting the Parking Space?
+PASS: List in a Click – Fill out the form available in https://www.parkroll.com

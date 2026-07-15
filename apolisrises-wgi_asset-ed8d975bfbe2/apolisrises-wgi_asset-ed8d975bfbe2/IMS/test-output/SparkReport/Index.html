@@ -1,0 +1,940 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Extent</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa bdd-report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Automation Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Jun 17, 2022 07:11:38 PM</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">@pmprogramchecklist</a><a class="dropdown-item" href="#">@status</a><a class="dropdown-item" href="#">@pmsubdivision</a><a class="dropdown-item" href="#">@reg</a><a class="dropdown-item" href="#">@Pmgeneralclean</a><a class="dropdown-item" href="#">@login</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Login</p>
+            <p class="text-sm">
+              <span>7:11:39 PM</span> / <span>00:00:27:543</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Login</h5>
+<span class='badge badge-success'>06.17.2022 7:11:39 PM</span>
+<span class='badge badge-danger'>06.17.2022 7:12:06 PM</span>
+<span class='badge badge-default'>00:00:27:543</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="2"><span class="badge log pass-bg mr-2">Pass</span>Successful Login With Valid Credentials</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_launch_the_browser()">
+                <span>Given User launchs the browser</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.login()">
+                <span>When User login to the application</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">PreventiveMaintenance</p>
+            <p class="text-sm">
+              <span>7:12:06 PM</span> / <span>00:01:21:615</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">PreventiveMaintenance</h5>
+<span class='badge badge-success'>06.17.2022 7:12:06 PM</span>
+<span class='badge badge-danger'>06.17.2022 7:13:28 PM</span>
+<span class='badge badge-default'>00:01:21:615</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="6"><span class="badge log pass-bg mr-2">Pass</span>Status page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.Status()">
+                <span>Given User click on status</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_navigate_to_pm_status()">
+                <span>Then User Navigate to PM status</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_click_on_add_status()">
+                <span>Then User click on add status</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_enter_the_mandatory_fields()">
+                <span>And User enter the mandatory fields</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_add_status_success_message()">
+                <span>Then User verify add status success message</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_edit_the_pm_status_values()">
+                <span>Then User edit the pm status values</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_edit_status_success_message()">
+                <span>Then User verify edit status success message</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_status_pmvalues()">
+                <span>Then User verify status pmvalues</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="15"><span class="badge log pass-bg mr-2">Pass</span>Subdivision page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_click_on_subdivision()">
+                <span>Given User click on Subdivision</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_click_on_add_subdivision()">
+                <span>Then User click on add subdivision</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_add_subdivision_successmsg()">
+                <span>And User verify add subdivision successmsg</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_edit_pmsubdivision_values()">
+                <span>Then User edit pmsubdivision values</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_editsubdivision_successmsg()">
+                <span>And User verify editsubdivision successmsg</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_subdivision_pmvalues()">
+                <span>Then User verify subdivision pmvalues</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="22"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Preventive Maintenance</p>
+            <p class="text-sm">
+              <span>7:13:28 PM</span> / <span>00:03:38:736</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Preventive Maintenance</h5>
+<span class='badge badge-success'>06.17.2022 7:13:28 PM</span>
+<span class='badge badge-danger'>06.17.2022 7:17:07 PM</span>
+<span class='badge badge-default'>00:03:38:736</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=22</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="23"><span class="badge log pass-bg mr-2">Pass</span>PM Program Checklist Page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_click_on_pm_program_checklist_page()">
+                <span>Given User click on PM Program Checklist Page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_click_on_add_program_checklist()">
+                <span>And User click on add program checklist</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_addprogramcl_successmsg()">
+                <span>Then User verify addprogramcl successmsg</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_edit_pmprogracl_values()">
+                <span>Then User edit pmprogracl values</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_editprogracl_successmsg()">
+                <span>And User verify editprogracl successmsg</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_pmcl_values()">
+                <span>Then User verify pmcl values</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_pmcl_filter()">
+                <span>Then User verify pmcl filter</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="31"><span class="badge log pass-bg mr-2">Pass</span>PM Program General Clean page</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_click_on_pm_program_general_clean_page_and_navigate_to_pm_program_generalclean()">
+                <span>Given User click on PM Program General Clean Page and navigate to pm program generalclean</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_click_on_add_program_generalclean()">
+                <span>Then User click on add program generalclean</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_enter_the_pm_data_picker()">
+                <span>And User enter the PM data picker</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_upload_files_before()">
+                <span>And User upload files before</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_upload_files_after()">
+                <span>And User upload files after</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_select_checkbox()">
+                <span>And User select checkbox</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_save_pmpgc_successmsg()">
+                <span>Then User verify save pmpgc successmsg</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_pmgc_approvebtn()">
+                <span>Then User verify pmgc approvebtn</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_pmgc_rejectbtn()">
+                <span>Then User verify pmgc rejectbtn</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_pmgc_approve()">
+                <span>Then User verify pmgc approve</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_pmgc_reject()">
+                <span>Then User verify pmgc reject</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_editpmpgc_values()">
+                <span>Then User verify editpmpgc values</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_submitpmpgc_successmsg()">
+                <span>Then User verify submitpmpgc successmsg</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_validate_filter_functions()">
+                <span>Then User validate filter functions</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_export_button()">
+                <span>Then User verify export button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_saved_filter()">
+                <span>Then User verify saved filter</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_submitted_filter()">
+                <span>Then User verify submitted filter</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_approved_filter()">
+                <span>Then User verify approved filter</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_removed_filter()">
+                <span>Then User verify removed filter</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepDef.StepDefinition.user_verify_view_attributes()">
+                <span>Then User verify view attributes</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">6</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>2</span>
+</span>
+<p class="name">@pmprogramchecklist</p>
+<p class="duration text-sm">2 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@pmprogramchecklist</h4>
+<span status="pass" class='badge log pass-bg'>2 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:13:28 PM</td>
+<td>
+<a href="#" class="linked" test-id='22' id='23'>PM Program Checklist Page</a>
+<div class="">
+<span class="badge badge-default">Preventive Maintenance.PM Program Checklist Page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:14:25 PM</td>
+<td>
+<a href="#" class="linked" test-id='22' id='31'>PM Program General Clean page</a>
+<div class="">
+<span class="badge badge-default">Preventive Maintenance.PM Program General Clean page</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>2</span>
+</span>
+<p class="name">@status</p>
+<p class="duration text-sm">2 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@status</h4>
+<span status="pass" class='badge log pass-bg'>2 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:12:06 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='6'>Status page</a>
+<div class="">
+<span class="badge badge-default">PreventiveMaintenance.Status page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:12:52 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='15'>Subdivision page</a>
+<div class="">
+<span class="badge badge-default">PreventiveMaintenance.Subdivision page</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@pmsubdivision</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@pmsubdivision</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:12:52 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='15'>Subdivision page</a>
+<div class="">
+<span class="badge badge-default">PreventiveMaintenance.Subdivision page</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>5</span>
+</span>
+<p class="name">@reg</p>
+<p class="duration text-sm">5 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@reg</h4>
+<span status="pass" class='badge log pass-bg'>5 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:11:39 PM</td>
+<td>
+<a href="#" class="linked" test-id='1' id='2'>Successful Login With Valid Credentials</a>
+<div class="">
+<span class="badge badge-default">Login.Successful Login With Valid Credentials</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:12:06 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='6'>Status page</a>
+<div class="">
+<span class="badge badge-default">PreventiveMaintenance.Status page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:12:52 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='15'>Subdivision page</a>
+<div class="">
+<span class="badge badge-default">PreventiveMaintenance.Subdivision page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:13:28 PM</td>
+<td>
+<a href="#" class="linked" test-id='22' id='23'>PM Program Checklist Page</a>
+<div class="">
+<span class="badge badge-default">Preventive Maintenance.PM Program Checklist Page</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:14:25 PM</td>
+<td>
+<a href="#" class="linked" test-id='22' id='31'>PM Program General Clean page</a>
+<div class="">
+<span class="badge badge-default">Preventive Maintenance.PM Program General Clean page</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Pmgeneralclean</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Pmgeneralclean</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:14:25 PM</td>
+<td>
+<a href="#" class="linked" test-id='22' id='31'>PM Program General Clean page</a>
+<div class="">
+<span class="badge badge-default">Preventive Maintenance.PM Program General Clean page</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@login</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@login</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:11:39 PM</td>
+<td>
+<a href="#" class="linked" test-id='1' id='2'>Successful Login With Valid Credentials</a>
+<div class="">
+<span class="badge badge-default">Login.Successful Login With Valid Credentials</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Jun 17, 2022 07:11:38 PM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Jun 17, 2022 07:17:07 PM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Features Passed</p>
+<h3>3</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Features Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Features</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'>
+<b>3</b> features passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> features failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Scenarios</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='child-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'><b>5</b> scenarios passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> scenarios failed,
+<b>0</b> skipped, <b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Steps</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='grandchild-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'><b>43</b> steps passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> steps failed,
+<b>0</b> skipped, <b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"Login":27.543,"PreventiveMaintenance":81.615,"Preventive Maintenance":218.736
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>@pmprogramchecklist</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@status</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@pmsubdivision</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@reg</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Pmgeneralclean</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@login</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 3,
+failParent: 0,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 5,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 43,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

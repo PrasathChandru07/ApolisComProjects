@@ -1,0 +1,1634 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Extent</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa bdd-report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Automation Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Jul 13, 2023 12:36:22 pm</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">@Newark</a><a class="dropdown-item" href="#">@Hollywood</a><a class="dropdown-item" href="#">@Pasadena</a><a class="dropdown-item" href="#">@Enfield</a><a class="dropdown-item" href="#">@Login</a><a class="dropdown-item" href="#">@Newyork</a><a class="dropdown-item" href="#">@Lax</a><a class="dropdown-item" href="#">@Manhattan</a><a class="dropdown-item" href="#">@mci_kansas</a><a class="dropdown-item" href="#">@Weehawken</a><a class="dropdown-item" href="#">@WestSpringfield</a><a class="dropdown-item" href="#">@ExtentParking</a><a class="dropdown-item" href="#">@Visalia</a><a class="dropdown-item" href="#">@HourlyParking</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Parkroll Signin and Login Validation</p>
+            <p class="text-sm">
+              <span>12:36:23 pm</span> / <span>00:00:45:104</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Parkroll Signin and Login Validation</h5>
+<span class='badge badge-success'>07.13.2023 12:36:23 pm</span>
+<span class='badge badge-danger'>07.13.2023 12:37:08 pm</span>
+<span class='badge badge-default'>00:00:45:104</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="2"><span class="badge log pass-bg mr-2">Pass</span>Validation for login with valid credentials</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_landing_on_the_home_page()">
+                <span>Given User landing on the home Page</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_the_login_button_for_login()">
+                <span>And User click on the login button for login</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_valid_details_for_login()">
+                <span>When User enter valid details for login</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_the_stay_signed_in_check_box()">
+                <span>And User click on the Stay signed in check box</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_signin_button_and_user_logged_in_successfully()">
+                <span>And User click signin button and user logged in successfully</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">Parkroll Hourly Parking Validation</p>
+            <p class="text-sm">
+              <span>12:37:08 pm</span> / <span>00:21:08:401</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Parkroll Hourly Parking Validation</h5>
+<span class='badge badge-success'>07.13.2023 12:37:08 pm</span>
+<span class='badge badge-danger'>07.13.2023 12:58:17 pm</span>
+<span class='badge badge-default'>00:21:08:401</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span class='badge badge-default pointer float-right ml-1 et'><i class="fa fa-chevron-down"></i></span>
+<span class='badge badge-default pointer float-right ct'><i class="fa fa-chevron-up"></i></span>
+</div>
+<div class="m-t-10 m-l-5"></div>
+</div>
+</div>
+<div class="accordion mt-4">
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="9"><span class="badge log pass-bg mr-2">Pass</span>Validation of manhattan property hourly parking</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_landing_on_the_parkroll_homepage()">
+                <span>Given User landing on the Parkroll homepage</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_location_manhattan()">
+                <span>And User enter location(manhattan)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_arrive_after_and_exit_before_date()">
+                <span>When User enter arrive after and exit before date</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_courtyard_edgewater_nyc_area_book_now_button()">
+                <span>And User click on courtyard edgewater nyc area book now button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_property_details_and_click_book_now_button()">
+                <span>And User validate property details and click book now button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_parking_times_and_select_parking_type_then_click_proceed_to_checkout_button()">
+                <span>Then User validate parking times and select parking type, then click proceed to checkout button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_checkout_details_and_card_details()">
+                <span>And User enter checkout details and card details</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pay_button()">
+                <span>And User click pay button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_get_reservation_confirmation_id()">
+                <span>And User get Reservation confirmation id</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="19"><span class="badge log pass-bg mr-2">Pass</span>Validation of Losangeles property hourly parking</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_landing_on_the_parkroll_homepage_and_enter_location_losangeles()">
+                <span>Given User landing on the Parkroll homepage and enter location(Losangeles)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_arrive_after_and_exit_before_date_on_losangeles()">
+                <span>When User enter arrive after and exit before date on Losangeles</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_sonesta_lax_book_now_button()">
+                <span>And User click on Sonesta LAX book now button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_property_details_and_click_book_now_button_on_losangeles()">
+                <span>And User validate property details and click book now button on Losangeles</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_parking_time_and_select_parking_type_then_click_proceed_to_checkout_button()">
+                <span>Then User validate parking time and select parking type, then click proceed to checkout button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_checkout_details_and_card_details_on_losangeles()">
+                <span>And User enter checkout details and card details on Losangeles</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pay_button_on_losangeles()">
+                <span>And User click pay button on Losangeles</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_get_reservation_confirmation_id_on_losangeles()">
+                <span>And User get Reservation confirmation id on Losangeles</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="28"><span class="badge log pass-bg mr-2">Pass</span>Validation of Pasadena property hourly parking</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_landing_on_the_parkroll_homepage_and_enter_location_pasadena()">
+                <span>Given User landing on the Parkroll homepage and enter location(Pasadena)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_arrive_after_and_exit_before_date_on_pasadena()">
+                <span>When User enter arrive after and exit before date on Pasadena</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_pasadena_book_now_button()">
+                <span>And User click on Pasadena book now button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_property_details_and_click_book_now_button_on_pasadena()">
+                <span>And User validate property details and click book now button on Pasadena</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_parking_time_and_select_parking_type_then_click_proceed_to_checkout_button_pasadena()">
+                <span>Then User validate parking time and select parking type, then click proceed to checkout button(Pasadena)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_checkout_details_and_card_details_on_pasadena()">
+                <span>And User enter checkout details and card details on Pasadena</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pay_button_on_pasadena()">
+                <span>And User click pay button on Pasadena</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_get_reservation_confirmation_id_on_pasadena()">
+                <span>And User get Reservation confirmation id on Pasadena</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="37"><span class="badge log pass-bg mr-2">Pass</span>Validation of Hollywood property hourly parking</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_landing_on_the_parkroll_homepage_and_enter_location_hollywood()">
+                <span>Given User landing on the Parkroll homepage and enter location(Hollywood)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_arrive_after_and_exit_before_date_on_hollywood()">
+                <span>When User enter arrive after and exit before date on Hollywood</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_hollywood_book_now_button()">
+                <span>And User click on Hollywood book now button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_property_details_and_click_book_now_button_on_hollywood()">
+                <span>And User validate property details and click book now button on Hollywood</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_parking_time_and_select_parking_type_then_click_proceed_to_checkout_button_hollywood()">
+                <span>Then User validate parking time and select parking type, then click proceed to checkout button(Hollywood)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_checkout_details_and_card_details_on_hollywood()">
+                <span>And User enter checkout details and card details on Hollywood</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pay_button_on_hollywood()">
+                <span>And User click pay button on Hollywood</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_get_reservation_confirmation_id_on_hollywood()">
+                <span>And User get Reservation confirmation id on Hollywood</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="46"><span class="badge log pass-bg mr-2">Pass</span>Validation of Weehawken property hourly parking</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_landing_on_the_parkroll_homepage_and_enter_location_weehawken()">
+                <span>Given User landing on the Parkroll homepage and enter location(Weehawken)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_arrive_after_and_exit_before_date_on_weehawken()">
+                <span>When User enter arrive after and exit before date on Weehawken</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_weehawken_book_now_button()">
+                <span>And User click on Weehawken book now button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_property_details_and_click_book_now_button_on_weehawken()">
+                <span>And User validate property details and click book now button on Weehawken</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_parking_time_and_select_parking_type_then_click_proceed_to_checkout_button_weehawken()">
+                <span>Then User validate parking time and select parking type, then click proceed to checkout button(Weehawken)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_checkout_details_and_card_details_on_weehawken()">
+                <span>And User enter checkout details and card details on Weehawken</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pay_button_on_weehawken()">
+                <span>And User click pay button on Weehawken</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_get_reservation_confirmation_id_on_weehawken()">
+                <span>And User get Reservation confirmation id on Weehawken</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="55"><span class="badge log pass-bg mr-2">Pass</span>Validation of Newyork property hourly parking</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_landing_on_the_parkroll_homepage_and_enter_location_newyork()">
+                <span>Given User landing on the Parkroll homepage and enter location(Newyork)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_arrive_after_and_exit_before_date_on_newyork()">
+                <span>When User enter arrive after and exit before date on Newyork</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_newyork_book_now_button()">
+                <span>And User click on Newyork book now button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_property_details_and_click_book_now_button_on_newyork()">
+                <span>And User validate property details and click book now button on Newyork</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_parking_time_and_select_parking_type_then_click_proceed_to_checkout_button_newyork()">
+                <span>Then User validate parking time and select parking type, then click proceed to checkout button(Newyork)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_checkout_details_and_card_details_on_newyork()">
+                <span>And User enter checkout details and card details on Newyork</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pay_button_on_newyork()">
+                <span>And User click pay button on Newyork</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_get_reservation_confirmation_id_on_newyork()">
+                <span>And User get Reservation confirmation id on Newyork</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="64"><span class="badge log pass-bg mr-2">Pass</span>Validation of mci_kansas property hourly parking</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_landing_on_the_parkroll_homepage_and_enter_location_mci_kansas()">
+                <span>Given User landing on the Parkroll homepage and enter location(mci_kansas)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_arrive_after_and_exit_before_date_on_mci_kansas()">
+                <span>When User enter arrive after and exit before date on mci_kansas</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_mci_kansas_book_now_button()">
+                <span>And User click on mci_kansas book now button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_property_details_and_click_book_now_button_on_mci_kansas()">
+                <span>And User validate property details and click book now button on mci_kansas</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_parking_time_and_select_parking_type_then_click_proceed_to_checkout_button_mci_kansas()">
+                <span>Then User validate parking time and select parking type, then click proceed to checkout button(mci_kansas)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_checkout_details_and_card_details_on_mci_kansas()">
+                <span>And User enter checkout details and card details on mci_kansas</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pay_button_on_mci_kansas()">
+                <span>And User click pay button on mci_kansas</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_get_reservation_confirmation_id_on_mci_kansas()">
+                <span>And User get Reservation confirmation id on mci_kansas</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="73"><span class="badge log pass-bg mr-2">Pass</span>Validation of Newark property hourly parking</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_landing_on_the_parkroll_homepage_and_enter_location_newark()">
+                <span>Given User landing on the Parkroll homepage and enter location(Newark)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_arrive_after_and_exit_before_date_on_newark()">
+                <span>When User enter arrive after and exit before date on Newark</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_newark_book_now_button()">
+                <span>And User click on Newark book now button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_property_details_and_click_book_now_button_on_newark()">
+                <span>And User validate property details and click book now button on Newark</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_parking_time_and_select_parking_type_then_click_proceed_to_checkout_button_newark()">
+                <span>Then User validate parking time and select parking type, then click proceed to checkout button(Newark)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_checkout_details_and_card_details_on_newark()">
+                <span>And User enter checkout details and card details on Newark</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pay_button_on_newark()">
+                <span>And User click pay button on Newark</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_get_reservation_confirmation_id_on_newark()">
+                <span>And User get Reservation confirmation id on Newark</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="82"><span class="badge log pass-bg mr-2">Pass</span>Validation of Enfield property hourly parking</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_landing_on_the_parkroll_homepage_and_enter_location_enfield()">
+                <span>Given User landing on the Parkroll homepage and enter location(Enfield)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_arrive_after_and_exit_before_date_on_enfield()">
+                <span>When User enter arrive after and exit before date on Enfield</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_enfield_book_now_button()">
+                <span>And User click on Enfield book now button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_property_details_and_click_book_now_button_on_enfield()">
+                <span>And User validate property details and click book now button on Enfield</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_parking_time_and_select_parking_type_then_click_proceed_to_checkout_button_enfield()">
+                <span>Then User validate parking time and select parking type, then click proceed to checkout button(Enfield)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_checkout_details_and_card_details_on_enfield()">
+                <span>And User enter checkout details and card details on Enfield</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pay_button_on_enfield()">
+                <span>And User click pay button on Enfield</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_get_reservation_confirmation_id_on_enfield()">
+                <span>And User get Reservation confirmation id on Enfield</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="91"><span class="badge log pass-bg mr-2">Pass</span>Validation of WestSpringfield property hourly parking</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_landing_on_the_parkroll_homepage_and_enter_location_west_springfield()">
+                <span>Given User landing on the Parkroll homepage and enter location(WestSpringfield)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_arrive_after_and_exit_before_date_on_west_springfield()">
+                <span>When User enter arrive after and exit before date on WestSpringfield</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_west_springfield_book_now_button()">
+                <span>And User click on WestSpringfield book now button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_property_details_and_click_book_now_button_on_enf_west_springfieldield()">
+                <span>And User validate property details and click book now button on EnfWestSpringfieldield</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_parking_time_and_select_parking_type_then_click_proceed_to_checkout_button_west_springfield()">
+                <span>Then User validate parking time and select parking type, then click proceed to checkout button(WestSpringfield)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_checkout_details_and_card_details_on_west_springfield()">
+                <span>And User enter checkout details and card details on WestSpringfield</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pay_button_on_west_springfield()">
+                <span>And User click pay button on WestSpringfield</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_get_reservation_confirmation_id_on_west_springfield()">
+                <span>And User get Reservation confirmation id on WestSpringfield</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+  <div class="card">
+    <div class="card-header" role="tab">
+      <div class="card-title">
+        <div class="node" id="100"><span class="badge log pass-bg mr-2">Pass</span>Validation of Visalia property hourly parking</div>
+      </div>
+    </div>
+        <div class="collapse">
+          <div class="card-body">
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_landing_on_the_parkroll_homepage_and_enter_location_visalia()">
+                <span>Given User landing on the Parkroll homepage and enter location(Visalia)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_arrive_after_and_exit_before_date_on_visalia()">
+                <span>When User enter arrive after and exit before date on Visalia</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_on_visalia_book_now_button()">
+                <span>And User click on Visalia book now button</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_property_details_and_click_book_now_button_on_visalia()">
+                <span>And User validate property details and click book now button on Visalia</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_validate_parking_time_and_select_parking_type_then_click_proceed_to_checkout_button_visalia()">
+                <span>Then User validate parking time and select parking type, then click proceed to checkout button(Visalia)</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_enter_checkout_details_and_card_details_on_visalia()">
+                <span>And User enter checkout details and card details on Visalia</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_click_pay_button_on_visalia()">
+                <span>And User click pay button on Visalia</span>
+      <div>
+      </div>
+              </div>
+              <div class="step pass-bg" title="org.stepdef.StepDefinition.user_get_reservation_confirmation_id_on_visalia()">
+                <span>And User get Reservation confirmation id on Visalia</span>
+      <div>
+      </div>
+              </div>
+          </div>
+        </div>
+  </div>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">14</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Newark</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Newark</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:51:13 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='73'>Validation of Newark property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Newark property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Hollywood</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Hollywood</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:43:29 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='37'>Validation of Hollywood property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Hollywood property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Pasadena</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Pasadena</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:41:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='28'>Validation of Pasadena property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Pasadena property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Enfield</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Enfield</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:53:12 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='82'>Validation of Enfield property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Enfield property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Login</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Login</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:36:23 pm</td>
+<td>
+<a href="#" class="linked" test-id='1' id='2'>Validation for login with valid credentials</a>
+<div class="">
+<span class="badge badge-default">Parkroll Signin and Login Validation.Validation for login with valid credentials</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Newyork</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Newyork</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:47:25 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='55'>Validation of Newyork property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Newyork property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Lax</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Lax</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:39:22 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='19'>Validation of Losangeles property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Losangeles property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Manhattan</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Manhattan</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:37:08 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='9'>Validation of manhattan property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of manhattan property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@mci_kansas</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@mci_kansas</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:49:21 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='64'>Validation of mci_kansas property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of mci_kansas property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Weehawken</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Weehawken</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:45:29 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='46'>Validation of Weehawken property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Weehawken property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@WestSpringfield</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@WestSpringfield</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:55:09 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='91'>Validation of WestSpringfield property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of WestSpringfield property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@ExtentParking</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@ExtentParking</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:37:08 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='9'>Validation of manhattan property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of manhattan property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>1</span>
+</span>
+<p class="name">@Visalia</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@Visalia</h4>
+<span status="pass" class='badge log pass-bg'>1 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:57:00 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='100'>Validation of Visalia property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Visalia property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>11</span>
+</span>
+<p class="name">@HourlyParking</p>
+<p class="duration text-sm">11 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>@HourlyParking</h4>
+<span status="pass" class='badge log pass-bg'>11 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:37:08 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='9'>Validation of manhattan property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of manhattan property hourly parking</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:39:22 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='19'>Validation of Losangeles property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Losangeles property hourly parking</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:41:30 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='28'>Validation of Pasadena property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Pasadena property hourly parking</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:43:29 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='37'>Validation of Hollywood property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Hollywood property hourly parking</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:45:29 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='46'>Validation of Weehawken property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Weehawken property hourly parking</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:47:25 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='55'>Validation of Newyork property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Newyork property hourly parking</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:49:21 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='64'>Validation of mci_kansas property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of mci_kansas property hourly parking</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:51:13 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='73'>Validation of Newark property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Newark property hourly parking</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:53:12 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='82'>Validation of Enfield property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Enfield property hourly parking</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:55:09 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='91'>Validation of WestSpringfield property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of WestSpringfield property hourly parking</span>
+</div>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>12:57:00 pm</td>
+<td>
+<a href="#" class="linked" test-id='8' id='100'>Validation of Visalia property hourly parking</a>
+<div class="">
+<span class="badge badge-default">Parkroll Hourly Parking Validation.Validation of Visalia property hourly parking</span>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Jul 13, 2023 12:36:22 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Jul 13, 2023 12:58:17 pm</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Features Passed</p>
+<h3>2</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Features Failed</p>
+<h3>0</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Features</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'>
+<b>2</b> features passed
+</small>
+</div>
+<div>
+<small data-tooltip='0%'><b>0</b> features failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Scenarios</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='child-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'><b>12</b> scenarios passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> scenarios failed,
+<b>0</b> skipped, <b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Steps</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='grandchild-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='100%'><b>94</b> steps passed</small></div>
+<div>
+<small data-tooltip='0%'><b>0</b> steps failed,
+<b>0</b> skipped, <b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"Parkroll Signin and Login Validation":45.104,"Parkroll Hourly Parking Validation":1268.401
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>@Newark</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Hollywood</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Pasadena</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Enfield</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Login</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Newyork</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Lax</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Manhattan</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@mci_kansas</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Weehawken</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@WestSpringfield</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@ExtentParking</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@Visalia</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>@HourlyParking</td>
+<td>11</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 2,
+failParent: 0,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 12,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 94,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@d6562a79075e061305ccfdb82f01e5e195e2d307/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

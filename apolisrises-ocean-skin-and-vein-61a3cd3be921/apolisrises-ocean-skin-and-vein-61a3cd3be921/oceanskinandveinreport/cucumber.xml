@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="0" name="io.cucumber.core.plugin.JUnitFormatter" skipped="0" tests="9" time="1,105.607">
+    <testcase classname="Ocean skin and vein Blog module" name="Verify blog page of ocean skin and vein" time="84.768">
+        <system-out><![CDATA[Given User enter blog page..................................................passed
+And User click Explore a Non-Surgical Option post...........................passed
+When User like the Explore a Non-Surgical Option post.......................passed
+And User should enter name..................................................passed
+And User should enter email id..............................................passed
+Then User should enter a comment............................................passed
+And User post a comment in Explore a Non-Surgical Option....................passed
+Then User get Your comment has been sent successfully message...............passed
+]]></system-out>
+    </testcase>
+    <testcase classname="Booking for a doctor appointment in Ocean skin and vein" name="Verify request an appointment" time="109.601">
+        <system-out><![CDATA[Given User click request an appointment.....................................passed
+Then User enter details for an appointment..................................passed
+Then User click submit button...............................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="Automation Script for Ocean Skin and Vein" name="Verify ocean skin and vein meet our team module" time="219.612">
+        <system-out><![CDATA[Given User launch the browser...............................................passed
+When User click on meet our team button.....................................passed
+And User read meet our team paragraph.......................................passed
+And User click on DIVYA SHOKEEN read more button............................passed
+Then User read DIVYA SHOKEEN paragraph......................................passed
+And User come back again meet our team1.....................................passed
+And User click RAJ KHALSA read more button..................................passed
+Then User read RAJ KHALSA paragraph.........................................passed
+Then User come back again meet our team2....................................passed
+Then User click NIKKI TANG MD read more button..............................passed
+And User read NIKKI TANG MD paragraph.......................................passed
+Then User come back meet our team3..........................................passed
+And User click ANH-DAO LE read more button..................................passed
+Then User read ANH-DAO LE paragraph.........................................passed
+Then User come back meet our team4..........................................passed
+And User click RITA BALYAN read more button.................................passed
+Then User read RITA BALYAN paragraph........................................passed
+Then User come back meet out team5..........................................passed
+And User click MELISSA MAURER read more button..............................passed
+Then User read MELISSA MAURER paragraph.....................................passed
+Then User come back meet out team6..........................................passed
+And User click ISABEL NGUYEN read more button...............................passed
+Then User read ISABEL NGUYEN paragraph......................................passed
+Then User come back meet out team7..........................................passed
+And User click STEFANI CORTRIGHT read more button...........................passed
+Then User read STEFANI CORTRIGHT paragraph..................................passed
+Then User come back meet out team8..........................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="Automation Script for Ocean Skin and Vein" name="Verify Ocean skin and vein Medical module" time="413.401">
+        <system-out><![CDATA[Given User click Medical button.............................................passed
+When User read medical paragraph............................................passed
+Then User click ACNE button.................................................passed
+Then User read ACNE paragraph...............................................passed
+Then User come back medical page............................................passed
+Then User click ALLERGIES button............................................passed
+Then User read ALLERGIES paragraph..........................................passed
+Then User come back medical page1...........................................passed
+Then User click ECZEMA button...............................................passed
+Then User read ECZEMA paragraph.............................................passed
+Then User come back medical page2...........................................passed
+Then User click MELASMA button..............................................passed
+Then User read MELASMA paragraph............................................passed
+Then User come back medical page3...........................................passed
+Then User click RASHES button...............................................passed
+Then User read RASHES paragraph.............................................passed
+Then User come back medical page4...........................................passed
+Then User click RHINOPHYMA button...........................................passed
+Then User read RHINOPHYMA paragraph.........................................passed
+Then User come back medical page5...........................................passed
+Then User click ROSACEA button..............................................passed
+Then User read ROSACEA paragraph............................................passed
+Then User come back medical page6...........................................passed
+Then User click SKIN CANCER button..........................................passed
+Then User read SKIN CANCER paragraph........................................passed
+Then User come back medical page7...........................................passed
+Then User click SKIN GROWTH button..........................................passed
+Then User read SKIN GROWTH paragraph........................................passed
+Then User click Skin Tags button............................................passed
+Then User read Skin Tags paragraph..........................................passed
+Then User come back skin growth page........................................passed
+Then User click ANGIOMAS button.............................................passed
+Then User read ANGIOMAS paragraph and back to skin growth page..............passed
+Then User click CYSTS button................................................passed
+Then User read CYSTS paragraph and back to skin growth page.................passed
+Then User click Fatty Tumors / Lipomas button...............................passed
+Then User read Fatty Tumors / Lipomas paragraph and back to skin growth page.passed
+Then User click Moles button................................................passed
+Then User read Moles paragraph and come back to skin growth page............passed
+Then User click Keloids button..............................................passed
+Then User read Keloids paragraph and come back to skin growth page..........passed
+Then User click Seborrheic Keratosis button.................................passed
+Then User read Seborrheic Keratosis paragraph and come back to skin growth page.passed
+Then User come back medical page............................................passed
+Then User click SKIN INFECTIONS button......................................passed
+Then User read SKIN INFECTIONS paragraph and come back medical page.........passed
+Then User click PSORIASIS button............................................passed
+Then User read PSORIASIS paragraph and come back medical page...............passed
+Then User click PEDIATRIC DERMATOLOGY button................................passed
+Then User read PEDIATRIC DERMATOLOGY paragraph and come back medical page...passed
+]]></system-out>
+    </testcase>
+    <testcase classname="Automation Script for Ocean Skin and Vein" name="Verify Ocean skin and vein surgical module" time="79.138">
+        <system-out><![CDATA[Given User click surgical page..............................................passed
+When User read surgical paragraph and come back to surgical page............passed
+Then User click TYPES OF SKIN CANCER button.................................passed
+Then User read skin cancer paragraph and come back to surgical page.........passed
+Then User click EXCISIONS button............................................passed
+Then User read EXCISIONS paragraph and come back to surgical page...........passed
+Then User click MOHS SURGERY button.........................................passed
+Then User read MOHS SURGERY paragraph and come back to surgical page........passed
+Then User click SUPERFICIAL RADIATION SURGERY button........................passed
+Then User read SUPERFICIAL RADIATION SURGERY paragraph......................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="Automation Script for Ocean Skin and Vein" name="Verify Vein Clinic module of Ocean skin and vein" time="28.743">
+        <system-out><![CDATA[Given User click Vein Clinic button.........................................passed
+Then User read about Vein Clinic and read treatments details................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="Automation Script for Ocean Skin and Vein" name="Verify Ocean skin and vein Cosmetic module" time="104.693">
+        <system-out><![CDATA[Given User click Cosmetic button............................................passed
+When User click ACNE COSMETIC button........................................passed
+Then User read ACNE paragraph and come back to cosmetic page................passed
+Then User click ACNE SCARS button...........................................passed
+Then User read ACNE SCARS paragraph and come back to cosmetic page..........passed
+Then User click AGING HANDS button..........................................passed
+Then User read AGING HANDS paragraph and come back to cosmetic page.........passed
+Then User click CELLULITE button............................................passed
+Then User read CELLULITE paragraph and come back to cosmetic page...........passed
+Then User click DARK CIRCLES button.........................................passed
+Then User read DARK CIRCLES paragraph and come back to cosmetic page........passed
+Then User click HAIR LOSS button............................................passed
+Then User read HAIR LOSS paragraph and come back to cosmetic page...........passed
+Then User click LIPS button.................................................passed
+Then User read LIPS paragraph and come back to cosmetic page................passed
+Then User click NECK SCULPT button..........................................passed
+Then User read NECK SCULPT paragraph and come back to cosmetic page.........passed
+Then User click PORE SIZE button............................................passed
+Then User read PORE SIZE paragraph and come back to cosmetic page...........passed
+Then User click SKIN TAGS in cosmetic button................................passed
+Then User read SKIN TAGS paragraph and come back to cosmetic page...........passed
+Then User click UNEVEN TONE button..........................................passed
+Then User read UNEVEN TONE paragraph and come back to cosmetic page.........passed
+Then User click VOLUME LOSS button..........................................passed
+Then User read VOLUME LOSS paragraph and come back to cosmetic page.........passed
+Then User click WRINKLES button.............................................passed
+Then User read WRINKLES paragraph and come back to cosmetic page............passed
+Then User read Cosmetics our services paragraph.............................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="Automation Script for Ocean Skin and Vein" name="Verify Ocean skin and vein SPA module" time="52.679">
+        <system-out><![CDATA[Given User click SPA button.................................................passed
+When User read spa paragraph................................................passed
+Then User click ACNE spa button.............................................passed
+Then User read acne content and back to spa page............................passed
+Then User click Rejuvenating / Anti-Aging button............................passed
+Then User read Rejuvenating / Anti-Aging content and back to spa page.......passed
+Then User click Rosacea spa button..........................................passed
+Then User read Rosacea content and back to spa page.........................passed
+Then User click Classic Skincare spa button.................................passed
+Then User read Classic Skincare content.....................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="Automation Script for Ocean Skin and Vein" name="Verify Ocean skin and vein Resource module" time="12.102">
+        <system-out><![CDATA[Given User click Resource button............................................passed
+When User read all content in resource page.................................passed
+Then User click Pre and Post Procedure Care Information button..............passed
+]]></system-out>
+    </testcase>
+</testsuite>
