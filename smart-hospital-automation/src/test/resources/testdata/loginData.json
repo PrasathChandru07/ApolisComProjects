@@ -1,0 +1,26 @@
+[
+  {
+    "scenario": "invalid_username",
+    "username": "invalid_user",
+    "password": "WrongPass123",
+    "expectedResult": "error"
+  },
+  {
+    "scenario": "blank_username",
+    "username": "",
+    "password": "SomePass123",
+    "expectedResult": "error"
+  },
+  {
+    "scenario": "blank_password",
+    "username": "valid_user",
+    "password": "",
+    "expectedResult": "error"
+  },
+  {
+    "scenario": "both_blank",
+    "username": "",
+    "password": "",
+    "expectedResult": "error"
+  }
+]

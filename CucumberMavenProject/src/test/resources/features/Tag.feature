@@ -1,3 +1,4 @@
+@Everything 
 Feature: Login Functionality
 
 @smoke

@@ -1,5 +1,7 @@
 package org.contentValidationPageObject;
 
+import java.time.Duration;
+
 /*
 * 
 * ParkingRentals.java created on 14-07-2022
@@ -58,7 +60,7 @@ public class ParkingRentals extends FunctionalLibrary {
 	@FindBy(xpath = "//div[@aria-label='Registered successfully!']")
 	public WebElement RegisteredSuccessMsg;
 	
-	WebDriverWait wait = new WebDriverWait( driver, 10);
+	WebDriverWait wait = new WebDriverWait( driver, Duration.ofSeconds(20));
 
 //	public WebDriver driver;
 

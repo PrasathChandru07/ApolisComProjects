@@ -29,7 +29,7 @@ public class Login extends FunctionalLibrary {
 
 		browserLaunch("chrome");
 
-		launchURL("https://parcnroll.com/");
+		launchURL("https://parkroll.com/");
 		
 		screenShot();
 

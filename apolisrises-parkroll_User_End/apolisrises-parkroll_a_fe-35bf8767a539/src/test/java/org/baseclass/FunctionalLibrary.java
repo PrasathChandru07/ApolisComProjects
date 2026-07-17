@@ -247,7 +247,7 @@ public class FunctionalLibrary extends DataDriven {
 
 	public static void waitUntilElementVisibility(WebElement element) throws Exception {
 		try {
-			WebDriverWait w = new WebDriverWait(driver, 30);
+			WebDriverWait w = new WebDriverWait(driver,Duration.ofSeconds(30));
 			w.until(ExpectedConditions.visibilityOf(element));
 		} catch (Exception e) {
 			e.printStackTrace();
@@ -257,7 +257,7 @@ public class FunctionalLibrary extends DataDriven {
 
 	public static void waitUntilAlertPresent() throws Exception {
 		try {
-			WebDriverWait w = new WebDriverWait(driver, 20);
+			WebDriverWait w = new WebDriverWait(driver, Duration.ofSeconds(20));
 			w.until(ExpectedConditions.alertIsPresent());
 		} catch (Exception e) {
 			e.printStackTrace();
@@ -373,7 +373,7 @@ public class FunctionalLibrary extends DataDriven {
 
 		try {
 
-			WebDriverWait wait = new WebDriverWait(driver, 30);
+			WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
 
 			WebElement element = wait.until(ExpectedConditions.elementToBeClickable(By.xpath(xpath)));
 			JavascriptExecutor executor = (JavascriptExecutor) driver;
