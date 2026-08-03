@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+  <meta name="description" content="TestNG unit test results." />
+  <link href="css/bootstrap.min.css" rel="stylesheet" />
+  <link href="css/reportng.css" rel="stylesheet" />
+  <link href="css/reportngClass.css" rel="stylesheet" />
+  <script type="text/javascript" src="js/reportngClass.js"></script>
+  <script type="text/javascript" src="js/jquery-1.4.4.min.js"></script> 
+  <script type="text/javascript" src="js/jquery.tablesorter.min.js"></script>
+  <script type="text/javascript">
+	$(document).ready(function(){
+		$('.tablesorter').tablesorter({sortList: [[0,0]]});
+	});
+  </script>
+</head>
+<body onload="doParse(); return false;" onkeypress="collapseExpand();">
+<div class="well well-large">
+	<b>Test Info</b>
+	<table class="table">
+	  <tr>
+	    <th>Test Name : </th>
+	    <th>
+	    	<div class="tooltipCustom">
+	    		<img src="images/copy.png" width="10" height="15" alt="Copy to Clipboard" onclick="copyToClipboard('#testNameId')"/>
+	    		<span class="tooltiptextCustom">Copy Test name</span>
+			</div>
+	    </th>
+	    <th id="testNameId">Add Customer Test</th> 
+	  </tr>
+	  <tr>
+	    <th>Test Class : </th>
+	    <th>
+	    	<div class="tooltipCustom">
+	    		<img src="images/copy.png" width="10" height="15" alt="Copy to Clipboard" onclick="copyToClipboard('#testClassId')"/>
+	    		<span class="tooltiptextCustom">Copy full path Class name</span>
+			</div>
+	    	<div class="tooltipCustom">
+	    		<img src="images/copy.png" width="10" height="15" alt="Copy to Clipboard" onclick="copyToClipboard('#testClassNameId')"/>
+	    		<span class="tooltiptextCustom">Copy Class name</span>
+			</div>
+	    </th> 
+	    <th id="testClassId">com.w2a.testcases.AddCustomerTest</th>
+	    <th id="testClassNameId" hidden="true">AddCustomerTest</th>
+	  </tr>
+	  <tr>
+	    <th>Suite Name : </th>
+	    <th>
+	    	<div class="tooltipCustom">
+	    		<img src="images/copy.png" width="10" height="15" alt="Copy to Clipboard" onclick="copyToClipboard('#suiteNameId')"/>
+	    		<span class="tooltiptextCustom">Copy Suite name</span>
+			</div>
+		</th>
+	    <th id="suiteNameId">Data Driven Basic</th>
+	  </tr>
+	  <tr>
+	    <th>Suite XML : </th>
+	    <th>
+	    	<div class="tooltipCustom">
+	    		<img src="images/copy.png" width="10" height="15" alt="Copy to Clipboard" onclick="copyToClipboard('#suiteXMLId')"/>
+	    		<span class="tooltiptextCustom">Copy Suite full path name</span>
+			</div>
+	    	<div class="tooltipCustom">
+	    		<img src="images/copy.png" width="10" height="15" alt="Copy to Clipboard" onclick="copyToClipboard('#suiteXMLNameId')"/>
+	    		<span class="tooltiptextCustom">Copy Suite file name</span>
+			</div>
+	    </th> 
+	  	<th id="suiteXMLId">C:\Users\chand\ApolisComProjacts\BDDFrameWork\src\test\resources\runner\testng.xml</th>
+	  	<th id="suiteXMLNameId" hidden="true">testng.xml</th>
+	  </tr>
+	  	  <tr>
+	    <th>Total Time : </th>
+	    <th></th>
+	    <th>00:00:08</th> 
+	  </tr>
+	  <tr>
+	    <th>Total Steps : </th>
+	   	<th></th>
+	    <th>1</th> 
+	  </tr>
+	  <tr>
+	    <th>Status : </th>
+	    <th></th>
+	    <th><font color="green">PASS</font></th>
+	  </tr>
+	  	  	  <tr>
+	    <th>Class Timeline</th>
+	    <th></th>
+	    <th>
+	      	      <div class="class-timeline-entry">
+	        <div class="class-timeline-bar">
+	          	            	            	            	            <div class="ctb-segment ctb-passed"
+	                 style="flex-grow: 8074;"
+	                 title="addCustomer | PASSED | 8.074s"
+	                 onclick="document.getElementById('ctbrow_491155542').scrollIntoView({behavior:'smooth',block:'center'});"></div>
+	          	        </div>
+	      </div>
+	      	    </th>
+	  </tr>
+	  	</table>
+</div>
+<div class="well well-large">
+	<div class="row">
+		<div class="col-xs-12">
+	        <div class="text-right">
+	            <button id="hideResults" type="button" class="btn-danger" onclick="collapseExpand(this);" onkeypress="collapseExpand(this);" class="btn pull-right" title="Click or Press Any key to collapse/expand All Failed Tests and Configuration Methods">Show Only Failures</button>
+	        </div>
+	    </div>
+	</div>
+	<table class="tablesorter" border="1">
+		<thead>
+		<tr>
+		<th class="headerTime">Time</th>
+		<th class="headerTime" width="12%">Info</th>
+		<th class="headerTime" width="88%">Test</th>
+		</tr>
+		</thead>
+		<tbody>
+		
+				
+				
+												
+				
+				
+												<tr id="ctbrow_491155542">
+			<td class="time">1784786407079</td>
+			<td class="header passed" colspan="4" onClick="toggleElement('96acfda2-0d90-4666-92fc-ca5f9f796ecc','block');changeSingleIcon('span-96acfda2-0d90-4666-92fc-ca5f9f796ecc');" title="Click to expand/collapse" style="cursor: pointer;">
+			<div style="float:left;"><i>Class&nbsp;:&nbsp;</i>com.w2a.testcases.AddCustomerTest</div>
+			<div style="float:right;">@Test @ with DataProvider : ["getData"] &nbsp;&nbsp;<span id='span-96acfda2-0d90-4666-92fc-ca5f9f796ecc' class="glyphicon glyphicon-menu-down"></span></div>
+			</td>
+			</tr>
+			<tr>
+	<td class="time">1784786407079</td>
+	<td class="methodTest">
+		<span class="description"><b>Method: </b>addCustomer</span><br>
+			<span class="description"><b>Description: </b></span><br>
+							<span class="duration"><b>Duration: </b>8.074s</span><br>
+	</td>
+	<td class="result">
+					<i>Method arguments: </i><span class="arguments">"Raman", "Arora", "A234wd", ""</span><br>
+				<div class="stackTrace" id="96acfda2-0d90-4666-92fc-ca5f9f796ecc" style="display: block;">
+												<span class="">&lt;br&gt;</span><br>
+												<span class="">&lt;a target=&quot;_blank&quot; href=&quot;C:\Users\chand\ApolisComProjacts\BDDFrameWork\test-output\screenshots\AddCustomerTest_20260723_113011.png&quot;&gt;Screenshot&lt;/a&gt;</span><br>
+												<span class="">&lt;br&gt;</span><br>
+												<span class="">&lt;img src=&quot;C:\Users\chand\ApolisComProjacts\BDDFrameWork\test-output\screenshots\AddCustomerTest_20260723_113011.png&quot; height=&quot;200&quot; width=&quot;200&quot;/&gt;</span><br>
+								</div>
+	</td>
+</tr>
+					  
+	</tbody>
+	</table>
+</div>
+</body>
+</html>
