@@ -4,10 +4,10 @@
            failures="0"
            errors="0"
            skipped="0"
-           time="3.680">
+           time="3.237">
   <properties />
   
   
-            <testcase name="loginAsBankManager" time="3.680" classname="com.w2a.testcases.BankManagerLoginTest" />
+            <testcase name="loginAsBankManager" time="3.237" classname="com.w2a.testcases.BankManagerLoginTest" />
       
 </testsuite>

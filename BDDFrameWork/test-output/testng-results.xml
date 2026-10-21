@@ -26,21 +26,21 @@
       <![CDATA[<br>]]>
     </line>
     <line>
-      <![CDATA[<a target="_blank" href="C:\Users\chand\ApolisComProjacts\BDDFrameWork\test-output\screenshots\AddCustomerTest_20260723_113011.png">Screenshot</a>]]>
+      <![CDATA[<a target="_blank" href="C:\Users\chand\ApolisComProjacts\BDDFrameWork\test-output\screenshots\AddCustomerTest_20261013_120654.png">Screenshot</a>]]>
     </line>
     <line>
       <![CDATA[<br>]]>
     </line>
     <line>
-      <![CDATA[<img src="C:\Users\chand\ApolisComProjacts\BDDFrameWork\test-output\screenshots\AddCustomerTest_20260723_113011.png" height="200" width="200"/>]]>
+      <![CDATA[<img src="C:\Users\chand\ApolisComProjacts\BDDFrameWork\test-output\screenshots\AddCustomerTest_20261013_120654.png" height="200" width="200"/>]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-07-23T11:30:02 IST" name="Data Driven Basic" finished-at="2026-07-23T11:30:15 IST" duration-ms="12700">
+  <suite started-at="2026-10-13T12:06:46 IST" name="Data Driven Basic" finished-at="2026-10-13T12:06:57 IST" duration-ms="11026">
     <groups>
     </groups>
-    <test started-at="2026-07-23T11:30:02 IST" name="Bank Manager Login Test" finished-at="2026-07-23T11:30:06 IST" duration-ms="3847">
+    <test started-at="2026-10-13T12:06:46 IST" name="Bank Manager Login Test" finished-at="2026-10-13T12:06:49 IST" duration-ms="3373">
       <class name="com.w2a.testcases.BankManagerLoginTest">
-        <test-method signature="loginAsBankManager()[pri:0, instance:com.w2a.testcases.BankManagerLoginTest@5327a06e]" started-at="2026-07-23T11:30:02 IST" name="loginAsBankManager" finished-at="2026-07-23T11:30:06 IST" duration-ms="3680" status="PASS">
+        <test-method signature="loginAsBankManager()[pri:0, instance:com.w2a.testcases.BankManagerLoginTest@5327a06e]" started-at="2026-10-13T12:06:46 IST" name="loginAsBankManager" finished-at="2026-10-13T12:06:49 IST" duration-ms="3237" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[Login Successfully executed]]>
@@ -49,13 +49,13 @@
         </test-method> <!-- loginAsBankManager -->
       </class> <!-- com.w2a.testcases.BankManagerLoginTest -->
     </test> <!-- Bank Manager Login Test -->
-    <test started-at="2026-07-23T11:30:07 IST" name="Add Customer Test" finished-at="2026-07-23T11:30:15 IST" duration-ms="8096">
+    <test started-at="2026-10-13T12:06:50 IST" name="Add Customer Test" finished-at="2026-10-13T12:06:57 IST" duration-ms="6948">
       <class name="com.w2a.testcases.AddCustomerTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.w2a.testcases.AddCustomerTest@15dd5ac2]" started-at="2026-07-23T11:29:58 IST" name="setUp" finished-at="2026-07-23T11:30:02 IST" duration-ms="3923" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.w2a.testcases.AddCustomerTest@15dd5ac2]" started-at="2026-10-13T12:06:33 IST" name="setUp" finished-at="2026-10-13T12:06:46 IST" duration-ms="12747" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="addCustomer(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.w2a.testcases.AddCustomerTest@15dd5ac2]" started-at="2026-07-23T11:30:07 IST" name="addCustomer" data-provider="getData" finished-at="2026-07-23T11:30:15 IST" duration-ms="8074" status="PASS">
+        <test-method signature="addCustomer(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.w2a.testcases.AddCustomerTest@15dd5ac2]" started-at="2026-10-13T12:06:50 IST" name="addCustomer" data-provider="getData" finished-at="2026-10-13T12:06:57 IST" duration-ms="6914" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -83,17 +83,17 @@
               <![CDATA[<br>]]>
             </line>
             <line>
-              <![CDATA[<a target="_blank" href="C:\Users\chand\ApolisComProjacts\BDDFrameWork\test-output\screenshots\AddCustomerTest_20260723_113011.png">Screenshot</a>]]>
+              <![CDATA[<a target="_blank" href="C:\Users\chand\ApolisComProjacts\BDDFrameWork\test-output\screenshots\AddCustomerTest_20261013_120654.png">Screenshot</a>]]>
             </line>
             <line>
               <![CDATA[<br>]]>
             </line>
             <line>
-              <![CDATA[<img src="C:\Users\chand\ApolisComProjacts\BDDFrameWork\test-output\screenshots\AddCustomerTest_20260723_113011.png" height="200" width="200"/>]]>
+              <![CDATA[<img src="C:\Users\chand\ApolisComProjacts\BDDFrameWork\test-output\screenshots\AddCustomerTest_20261013_120654.png" height="200" width="200"/>]]>
             </line>
           </reporter-output>
         </test-method> <!-- addCustomer -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.w2a.testcases.AddCustomerTest@15dd5ac2]" started-at="2026-07-23T11:30:15 IST" name="tearDown" finished-at="2026-07-23T11:30:16 IST" duration-ms="1014" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.w2a.testcases.AddCustomerTest@15dd5ac2]" started-at="2026-10-13T12:06:57 IST" name="tearDown" finished-at="2026-10-13T12:06:58 IST" duration-ms="843" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->

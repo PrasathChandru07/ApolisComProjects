@@ -4,10 +4,10 @@
            failures="0"
            errors="0"
            skipped="0"
-           time="8.074">
+           time="6.914">
   <properties />
   
   
-            <testcase name="addCustomer" time="8.074" classname="com.w2a.testcases.AddCustomerTest" />
+            <testcase name="addCustomer" time="6.914" classname="com.w2a.testcases.AddCustomerTest" />
       
 </testsuite>
